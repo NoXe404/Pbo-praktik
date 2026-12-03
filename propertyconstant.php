@@ -2,7 +2,7 @@
 
 namespace Pbo\Marketplace;
 
-class produk {
+trait produk {
 
     private string $kode;
     private string $nama;
@@ -13,7 +13,7 @@ class produk {
     public const PAJAK = 0.11;
 
 public function __construct(){
-   
+
 }
 
 //setter
