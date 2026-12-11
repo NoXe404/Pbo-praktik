@@ -12,9 +12,9 @@ trait produk {
     //connstant
     public const PAJAK = 0.11;
 
-public function __construct(){
+    public function __construct(){
 
-}
+    }
 
 //setter
 
