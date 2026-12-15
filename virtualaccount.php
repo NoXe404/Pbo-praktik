@@ -1,15 +1,14 @@
+
 <?php
 
 namespace Pbo\Marketplace;
 
 require_once('./payment.php');
 
-use Pbo\Marketplace\payment;
-
-class virtualaccount extends payment {
+class virtualaccount implements paymentinterface {
 
     public function pay() {
-        return "bayar via va";
+        return "pembayaran menggunakan Virtual Account berhasil";
     }
 
 }
